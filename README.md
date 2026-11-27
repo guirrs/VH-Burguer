@@ -2,7 +2,7 @@
 
 Aplicação web para gerenciamento e apresentação de produtos, categorias e promoções da VH Burguer. O repositório está organizado em um frontend Next.js/React, uma API ASP.NET Core e um script SQL Server para criar e popular o banco. 
 
-> **Importante — arquivos necessários ainda não estão no repositório:** no clone analisado, `UI/vh-burguer/package.json` não existe, então não é possível instalar ou iniciar o frontend com npm. A API também depende das configurações `Jwt:Key`, `Jwt:Issuer` e `Jwt:Audience`, que não estão versionadas. Antes de executar, siga os pré-requisitos abaixo e obtenha/prepare esses arquivos localmente. O `.gitignore` da raiz contém `*.json`, regra que também impede o versionamento do `package.json` e dos arquivos JSON de configuração.
+> **Importante — arquivos necessários ainda não estão no repositório:** no clone analisado, `UI/vh-burguer/package.json` não existe, então não é possível instalar ou iniciar o frontend com npm. A API também depende das configurações `Jwt:Key`, `Jwt:Issuer` e `Jwt:Audience`, que não estão versionadas. Antes de executar, siga os pré-requisitos abaixo e obtenha/prepare esses arquivos localmente. O `.gitignore` da raiz contém `*.json`, regra que também impede o versionamento do `package.json` e dos arquivos JSON de configuração. 
 
 ## Tecnologias
 
