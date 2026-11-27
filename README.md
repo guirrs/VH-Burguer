@@ -25,7 +25,7 @@ Aplicação web para gerenciamento e apresentação de produtos, categorias e pr
 - **SQL Server LocalDB** no Windows, ou uma instância SQL Server compatível
 
 - SQL Server Management Studio (SSMS) ou outra ferramenta para executar o script SQL
-  
+
 
 ## 1. Clonar o repositório
 
